@@ -29,7 +29,7 @@ Sales, customer, order and marketing data are stored in separate tables. The obj
 
 ## Dataset
 
-Six related CSV files are provided in [`data/`](data/):
+Six related CSV files are provided in file :
 
 | File | Rows | Description |
 |---|---:|---|
@@ -128,20 +128,6 @@ NovaRetail-Marketing-Sales-Analytics/
 - The notebook has been syntax-checked and packaged with cleared outputs, but a full end-to-end execution has not been certified in this release.
 - SQL scripts are prepared for MySQL 8.0 but have not been certified by execution against a live MySQL instance as part of this package build.
 - The PBIX and screenshots are included as supplied; dashboard visuals have not been programmatically revalidated in Power BI Desktop during packaging.
-
-## Screenshots
-
-### Home page
-![NovaRetail dashboard home](screenshots/dashboard_home.png)
-
-### Executive Overview — Revenue
-![Executive Overview Revenue](screenshots/executive_overview_revenue.png)
-
-### Executive Overview — Orders
-![Executive Overview Orders](screenshots/executive_overview_orders.png)
-
-### Marketing Performance
-![Marketing Performance](screenshots/marketing_performance.png)
 
 ## Author
 
